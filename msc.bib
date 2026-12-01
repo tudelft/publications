@@ -99,6 +99,18 @@
 	year      = {2026}
 }
 
+@mastersthesis{uuid:9062adf2-f905-4826-a1da-da16cd521e98,
+	abstract  = {Micro Air Vehicles operate under strict constraints on weight, cost, and computational resources, making efficient sensor selection and placement crucial. Traditional morphology optimisation methods generally rely on proxy metrics and separate controller learning from the hardware configuration, an approach that is ill-suited for sensor placement due to the strong coupling between sensors and controller learning. This thesis proposes a hierarchical optimisation framework that addresses both sensor morphology and controller learning through nested evolution in search of the lightest configurations for autonomous exploration. A simulation environment was developed using an identified X500 drone model including PX4 autopilot dynamics and experimentally validated sensor models. Sensor configurations were optimised using NSGA-II for weight, cost and task fitness, while controllers were trained using Recurrent-NEAT. Results demonstrate that evolved sensor configurations significantly outperform the human-designed baseline, with some configurations achieving more than twice the exploration performance while using few sensors. Although computationally expensive, the proposed framework discovers lightweight, low-cost sensor configurations without requiring proxy metrics.},
+	author    = {Gaeta, L.},
+	keywords  = {Genetic Algorithm; Morphology; Micro Air Vehicle; NEAT},
+	note      = {de Wagter, C. (mentor); Ang, E.H.W. (mentor); Smeur, E.J.J. (graduation committee member); Popovic, M. (graduation committee member); Delft University of Technology (degree granting institution); graduation 10-12-2026},
+	school    = {TU Delft Aerospace Engineering},
+	title     = {Evolution of MAV Control and Sensor Configuration Using Evolutionary Algorithms: MAV Sensor Morphology Optimisation},
+	type      = {mathesis},
+	url       = {https://resolver.tudelft.nl/uuid:9062adf2-f905-4826-a1da-da16cd521e98},
+	year      = {2026}
+}
+
 @mastersthesis{uuid:7e0c7f9d-f418-486a-93d3-9dadf33a6614,
 	abstract  = {Ensuring the reliability of machine learning models in safety-critical space missions remains a significant challenge, especially when ground-truth data is unavailable for real-time validation. While machine learning can augment pipelines by extracting transmission spectra from complex light curves, vulnerabilities to instrument anomalies and domain shifts introduce risks. This study evaluates a modular safety cage architecture operating as a parallel monitoring layer to assess prediction validity without modifying the underlying estimator. By monitoring runtime indicators, including uncertainty quantification, out-of-domain detection, and influence functions, the framework constrains the operational domain to a verified region. The results demonstrate that model failure is multifaceted, requiring indicator fusion strategies, and that applying safety-driven rejection allows for a small reduction in data coverage leading to a significant reduction in prediction error. In addition, the framework is extended with an error-aware model specialisation pipeline that partitions the parameter space to deploy specialised local experts.},
 	author    = {Grens, N.I.},
@@ -120,6 +132,18 @@
 	title     = {Asynchronous Event-Based Visual-Inertial Odometry for Flapping-Wing MAVs},
 	type      = {mathesis},
 	url       = {https://resolver.tudelft.nl/uuid:6b1796a0-4c41-43b9-ae07-f11ce44f1f83},
+	year      = {2026}
+}
+
+@mastersthesis{uuid:62a18588-43a5-4af1-ad8a-4417bb0c9a39,
+	abstract  = {Autonomous micro-air vehicles require reliable estimates of their motion under strict sensing and computational constraints. Event cameras offer high temporal resolution and low latency, making them suitable for agile flight. This thesis investigates self-supervised estimation of 6-DoF egomotion using a low-overlap stereo event-camera arrangement inspired by honeybee vision. Two wide-FOV cameras provide extensive monocular coverage with a small binocular overlap. This raises the question of whether calibrated stereo geometry can constrain metric scale as conventional stereo systems do, given the narrow binocular overlap. Two learning approaches are developed. The first uses contrast maximisation to align observations over time and a stereo reprojection loss to measure agreement between simultaneous left and right event images in the overlapping region. The second predicts depth and camera motion by reconstructing accumulated event images from neighbouring frames. The networks are trained by reconstructing accumulated event images from neighbouring frames. Both camera views are mapped onto a common grid of viewing directions, while the reconstruction accounts for the cameras’ separate physical positions. Training requires no ground-truth depth or egomotion labels. On MVSEC, both methods are evaluated with a shared encoder (SE) and a ConvGRU and with a double encoder (DE) that uses separate depth and pose encoders. SE event-image reprojection achieved the lowest linear and angular-velocity component RMSEs among the trained models, at 0.165 m/s and 2.626 º/s. The Cyberzoo evaluation compared only contrast maximisation SE with event-image reprojection DE. Contrast maximisation SE achieved 0.116 m/sand 6.610 º/s against the onboard PX4 reference.},
+	author    = {Coll Puig, M.},
+	keywords  = {Neural Network; Stereo vision; Event cameras; Egomotion},
+	note      = {de Croon, G.C.H.E. (mentor); Delft University of Technology (degree granting institution); graduation 04-12-2026},
+	school    = {TU Delft Aerospace Engineering},
+	title     = {Self-Supervised Egomotion Estimation with Low-overlap Stereo Event Cameras},
+	type      = {mathesis},
+	url       = {https://resolver.tudelft.nl/uuid:62a18588-43a5-4af1-ad8a-4417bb0c9a39},
 	year      = {2026}
 }
 
@@ -1710,7 +1734,7 @@
 @mastersthesis{uuid:88e689a1-eb19-4e48-91b2-3b122a824503,
 	abstract  = {When observing an Autonomous Unmanned Aerial Vehicle(UAV) race, one would be hard-pressed to call it racing as the actual velocities attained are extremely low. This article addresses this shortcoming by proposing a method of generating and executing a racing trajectory for a UAV, through a series of position objectives representative of a racing environment, with the goal of significantly improving the velocity when compared to the current norm of PID controllers. The method consists of applying Nonlinear Model Predictive Control with the capability of dynamically updating the position goal based upon internal state estimation to generate a set of inputs for a UAV. To prove the viability of the proposed method we test by using numerical simulations, a flight simulator environment(Gazebo) and a series of real-world flight tests on the Bebop1 UAV. Through 2 iterations of the testing process it is proven that the method is able to significantly decrease the flight time ()through both simple and more complex short range manoeuvres(2m-4m). However model errors and an inability to fully control thrust on the UAV introduce a significant and consistent position error.},
 	author    = {Spronk, Simon},
-	keywords  = {},
+	keywords  = {Trajectory Planning; Nonlinear Model Predictive Control; Autonomous UAV Racing},
 	note      = {de Croon, Guido (mentor); Li, Shuo (graduation committee member); Delft University of Technology (degree granting institution); graduation 09-04-2020},
 	school    = {TU Delft Aerospace Engineering},
 	title     = {An NonlinearModel Predictive Control Approach to Autonomous UAV Racing Trajectory Generation \& Control},
